@@ -6,6 +6,8 @@ But that felt a bit too generic and dull for me.
 
 So, I turned to AI itself for help in refining the concept. That’s when the idea for HistoriasInteractivas truly came together: a fusion of human creativity and AI storytelling. What started as a basic idea evolved into an interactive platform where users and AI co-write stories in real time on Discord.
 
+Source: https://www.linkedin.com/posts/cristian-morales-canosa-b1018b364_devlog-historiasinteractivas-0-activity-7325116750847459328-sJzd?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFpwZHwBZa4uaXCkQjLYjdsDqL5aVLHV9fI
+
 ---
 
 # Devlog of HistoriasInteractivas / Initial Development - #1
@@ -15,6 +17,8 @@ At first glance, the most challenging part might seem to be writing the code and
 However, due to my lack of experience with data privacy and security, integrating API keys securely through `.env` files proved to be more difficult. On top of that, applying AI effectively within the bot required a bit of research and experimentation.
 
 Despite these challenges, the early development phase was an exciting learning experience and laid a solid foundation for the rest of the project, besides all the motivation that generates.
+
+Source: https://www.linkedin.com/posts/cristian-morales-canosa-b1018b364_devlog-historiasinteractivas-1-activity-7325117444534992896-qEMM?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFpwZHwBZa4uaXCkQjLYjdsDqL5aVLHV9fI
 
 ---
 
@@ -27,6 +31,8 @@ While testing the functionality of HistoriasInteractivas, I encountered two main
 
 After several hours of work, I was finally able to see the light at the end of the tunnel, just because every function in the code was doing exactly what it was supposed to! This marked the end of the coding and testing phase.
 
+Source: https://www.linkedin.com/posts/cristian-morales-canosa-b1018b364_devlog-historiasinteractivas-2-activity-7325117602521837568-1K47?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFpwZHwBZa4uaXCkQjLYjdsDqL5aVLHV9fI
+
 ---
 
 # Devlog of HistoriasInteractivas / Documentation - #3
@@ -37,6 +43,8 @@ After the general explanation, I focused on expanding a bit more on the motivati
 
 One of the biggest obstacles was the code documentation, as besides being in English, I had to understand and explain each code snippet correctly. It was after finishing it that I decided to create an HTML page using PDoc to document my code. However, I had to split the entire code because it was too large, and the page wouldn’t load correctly.
 
+Source: https://www.linkedin.com/posts/cristian-morales-canosa-b1018b364_activity-7325117691575332864-MtyS?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFpwZHwBZa4uaXCkQjLYjdsDqL5aVLHV9fI
+
 ---
 
 # Devlog of HistoriasInteractivas / Final Stage - #4
@@ -44,3 +52,5 @@ One of the biggest obstacles was the code documentation, as besides being in Eng
 As I have finally finished this project, at least for the moment, I hope that anyone that has read and investigated about it feel encouraged to create or support a project once in their lives. I feel really proud of myself just because I would have never imagined that I could ever done all what I have made.
 
 Thank you very much for your time!
+
+Source: https://www.linkedin.com/posts/cristian-morales-canosa-b1018b364_activity-7325117824471822336-kXeI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFpwZHwBZa4uaXCkQjLYjdsDqL5aVLHV9fI
