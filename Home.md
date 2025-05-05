@@ -19,4 +19,4 @@ This section contains the technical documentation of the project, auto-generated
 
 This devlog captures the development journey of HistoriasInteractivas. It includes key decisions, technical challenges, implementation progress, and lessons learned along the way.
 
-Check out the devlog to follow the evolution of the project from idea to execution!
+Check out the [Devlog](https://github.com/moraalees/Proyecto-DIGI-BOT/wiki/Devlog) to follow the evolution of the project from idea to execution!
