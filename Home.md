@@ -4,4 +4,7 @@ This space provides a deeper look into the project, its goals, and the ideas tha
 
 ## Documentation
 
-[Configuración](https://moraalees.github.io/Proyecto-DIGI-BOT/config.html)
+- [Configuration](https://moraalees.github.io/Proyecto-DIGI-BOT/config.html)
+- [AI Integration](https://moraalees.github.io/Proyecto-DIGI-BOT/ai_integration.html)
+- [Commands](https://moraalees.github.io/Proyecto-DIGI-BOT/commands.html)
+- [Story](https://moraalees.github.io/Proyecto-DIGI-BOT/story.html)
