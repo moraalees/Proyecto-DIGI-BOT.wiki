@@ -36,3 +36,11 @@ The documentation phase was, personally, the most tedious part. On top of that, 
 After the general explanation, I focused on expanding a bit more on the motivation and also created the [CONTRIBUTING.md](https://github.com/moraalees/Proyecto-DIGI-BOT/blob/main/CONTRIBUTING.md) file, which would outline how to contribute to the project.
 
 One of the biggest obstacles was the code documentation, as besides being in English, I had to understand and explain each code snippet correctly. It was after finishing it that I decided to create an HTML page using PDoc to document my code. However, I had to split the entire code because it was too large, and the page wouldn’t load correctly.
+
+---
+
+# Devlog of HistoriasInteractivas / Final Stage - #4
+
+As I have finally finished this project, at least for the moment, I hope that anyone that has read and investigated about it feel encouraged to create or support a project once in their lives. I feel really proud of myself just because I would have never imagined that I could ever done all what I have made.
+
+Thank you very much for your time!
