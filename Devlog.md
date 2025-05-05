@@ -8,7 +8,7 @@ So, I turned to AI itself for help in refining the concept. That’s when the id
 
 # Initial Development - #1
 
-At first glance, the most challenging part might seem to be writing the code and making everything work—but to my surprise, that wasn’t the case. The coding process was quite smooth, as I had a clear vision from the start and was able to structure my ideas into well-defined functions, each with a specific purpose.
+At first glance, the most challenging part might seem to be writing the code and making everything work, but to my surprise, that wasn’t the case. The coding process was quite smooth, as I had a clear vision from the start and was able to structure my ideas into well-defined functions, each with a specific purpose.
 
 However, due to my lack of experience with data privacy and security, integrating API keys securely through `.env` files proved to be more difficult. On top of that, applying AI effectively within the bot required a bit of research and experimentation.
 
